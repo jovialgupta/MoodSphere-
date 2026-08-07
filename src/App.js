@@ -172,7 +172,7 @@ export default function App() {
     setNewMoodEmoji('');
     setNewMoodQuote('');
     setNewMoodActivities([]);
-e
+
     alert('Mood created! 🎉');
     setStage('choose');
   }
